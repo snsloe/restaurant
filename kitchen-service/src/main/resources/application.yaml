@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: kitchen-service
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health, info, env
+  endpoint:
+    health:
+      show-details: ALWAYS
+  info:
+    env:
+      enabled: true
+
+info:
+  app:
+    name: kitchen-service
+    version: 1.0

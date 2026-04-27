@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: waiter-service
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health, info, env
+  endpoint:
+    health:
+      show-details: ALWAYS
+  info:
+    env:
+      enabled: true
+
+info:
+  app:
+    name: waiter-service
+    version: 1.0
